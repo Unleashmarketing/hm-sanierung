@@ -958,11 +958,11 @@ footer{background:var(--ink); color:rgba(255,255,255,0.55); padding:56px 0 24px;
 
 .about-team{background:var(--paper-2)}
 .team-grid{display:grid; grid-template-columns:repeat(4, 1fr); gap:20px; margin-top:40px}
-@media(max-width:1000px){.team-grid{grid-template-columns:repeat(3, 1fr)}}
+@media(max-width:1000px){.team-grid{grid-template-columns:repeat(2, 1fr)}}
 @media(max-width:760px){.team-grid{grid-template-columns:repeat(2, 1fr); gap:14px}}
 .person{background:var(--paper); border:1px solid var(--line); border-radius:8px; overflow:hidden; display:flex; flex-direction:column}
 .person-img{aspect-ratio:4/5; overflow:hidden; background:var(--paper-2)}
-.person-img img{width:100%; height:100%; object-fit:cover; display:block}
+.person-img img{width:100%; height:100%; object-fit:cover; object-position:50% 25%; display:block}
 .person-body{padding:16px 18px 20px}
 .person-body h3{font-size:1.05rem; margin-bottom:6px}
 .person-role{display:block; font-size:0.72rem; color:var(--accent); font-weight:600; letter-spacing:0.08em; text-transform:uppercase}
@@ -983,7 +983,7 @@ footer{background:var(--ink); color:rgba(255,255,255,0.55); padding:56px 0 24px;
 
 .region-text h2{margin-bottom:16px}
 .region-text p{color:var(--muted); line-height:1.7; max-width:56ch}
-.about-services{background:var(--paper-2)}
+.about-services{background:var(--paper)}
 .svc-list{display:grid; grid-template-columns:repeat(3, 1fr); gap:20px; margin-top:40px}
 @media(max-width:960px){.svc-list{grid-template-columns:repeat(2, 1fr)}}
 @media(max-width:560px){.svc-list{grid-template-columns:1fr; gap:12px}}
@@ -1200,6 +1200,35 @@ window.gtag_report_lead=function(send_to){gtag('event','conversion',{'send_to':s
         <div class="pnum">06</div>
         <h3>Sauber, pünktlich, diskret</h3>
         <p>Wir decken ab, räumen täglich auf und übergeben besenrein. Was wir in Ihrem Zuhause sehen, bleibt bei uns.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section id="team" class="about-team">
+  <div class="wrap">
+    <div class="sh fade-up">
+      <div class="eyebrow">Unser Team</div>
+      <h2>Ihre Ansprechpartner</h2>
+      <p>Diese Menschen sind für Sie da, vom ersten Anruf bis zur Übergabe. Und einer sorgt dafür, dass dabei die Stimmung stimmt.</p>
+    </div>
+    <div class="team-grid">
+      <div class="person fade-up">
+        <div class="person-img"><img src="/img/team-sascha-400.webp" srcset="/img/team-sascha-400.webp 400w, /img/team-sascha-700.webp 700w" sizes="(max-width: 1000px) calc(50vw - 30px), 270px" alt="Sascha Heck, Geschäftsführer der Heinzelmänner GmbH" loading="lazy" decoding="async" width="700" height="1050"></div>
+        <div class="person-body"><span class="person-role">Geschäftsführer</span><h3>Sascha Heck</h3><p>Führt das Unternehmen und steht persönlich hinter jedem Festpreis.</p></div>
+      </div>
+      <div class="person fade-up d1">
+        <div class="person-img"><img src="/img/team-jonas-400.webp" srcset="/img/team-jonas-400.webp 400w, /img/team-jonas-700.webp 700w" sizes="(max-width: 1000px) calc(50vw - 30px), 270px" alt="Jonas, Geschäftsleitung bei HM Sanierung" loading="lazy" decoding="async" width="700" height="1050"></div>
+        <div class="person-body"><span class="person-role">Geschäftsleitung</span><h3>Jonas</h3><p>Behält Projekte, Teams und Termine im Blick, damit alles nach Plan läuft.</p></div>
+      </div>
+      <div class="person fade-up d2">
+        <div class="person-img"><img src="/img/team-tina-400.webp" srcset="/img/team-tina-400.webp 400w, /img/team-tina-700.webp 700w" sizes="(max-width: 1000px) calc(50vw - 30px), 270px" alt="Tina aus dem Sekretariat von HM Sanierung" loading="lazy" decoding="async" width="700" height="1050"></div>
+        <div class="person-body"><span class="person-role">Sekretariat</span><h3>Tina</h3><p>Ihre erste Stimme am Telefon. Koordiniert Anfragen und Termine.</p></div>
+      </div>
+      <div class="person fade-up d3">
+        <div class="person-img"><img src="/img/team-whiskey-400.webp" srcset="/img/team-whiskey-400.webp 400w, /img/team-whiskey-700.webp 700w" sizes="(max-width: 1000px) calc(50vw - 30px), 270px" alt="Bürohund Whiskey, Cuddle Manager bei HM Sanierung" loading="lazy" decoding="async" width="700" height="1050"></div>
+        <div class="person-body"><span class="person-role">Cuddle Manager</span><h3>Whiskey</h3><p>Zuständig für gute Laune im Büro. Streicheleinheiten sind im Festpreis inklusive.</p></div>
       </div>
     </div>
   </div>
