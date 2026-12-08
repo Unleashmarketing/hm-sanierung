@@ -1316,7 +1316,12 @@ input:invalid:not(:placeholder-shown) { border-color: #DC4C4C; }
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 
 @media (max-width:980px){.nav-drop:hover .nav-drop-panel,.nav-drop:focus-within .nav-drop-panel{transform:none}}
-@media (max-width:980px){.nav-drop-link:hover::before{background:var(--line)}}</style>
+@media (max-width:980px){.nav-drop-link:hover::before{background:var(--line)}}
+/* Top-Level-Link in der Navigation (Über uns) */
+.nav-top-link{display:inline-flex; align-items:center; font-weight:500}
+.nav-top-link[aria-current="page"]{color:var(--accent)}
+@media(max-width:980px){.nav-links .nav-top-link{display:block; width:100%; padding:12px 10px; font-family:var(--heading); font-weight:700; font-size:1.05rem}}
+</style>
 <script type="application/ld+json">[
   {
     "@context": "https://schema.org",
@@ -1421,6 +1426,7 @@ window.gtag_report_lead=function(send_to){gtag('event','conversion',{'send_to':s
           </a>
         </div>
       </div>
+      <a href="/ueber-uns/" class="nav-top-link">Über uns</a>
       <div class="mobile-contact-group">
         <span class="mobile-contact-label">Kontakt</span>
         <a href="tel:+491626151832" class="nav-mobile-only nav-phone-link" onclick="return gtag_report_conversion('tel:+491626151832', 'AW-16711717313/DDnTCMPs4NccEMGj4qA-');">
@@ -1929,8 +1935,8 @@ window.gtag_report_lead=function(send_to){gtag('event','conversion',{'send_to':s
       <p style="margin-top:10px"><a href="tel:+491626151832" style="color:#fff" onclick="return gtag_report_conversion('tel:+491626151832', 'AW-16711717313/DDnTCMPs4NccEMGj4qA-');">0162 6151832</a><br><a href="mailto:info@hm-sanierung.com">info@hm-sanierung.com</a></p>
     </div>
     <div>
-      <h2>Rechtliches</h2>
-      <ul><li><a href="/impressum/">Impressum</a></li><li><a href="/datenschutz/">Datenschutz</a></li><li><a href="/agb/">AGB</a></li></ul>
+      <h2>Unternehmen</h2>
+      <ul><li><a href="/ueber-uns/">Über uns</a></li><li><a href="/impressum/">Impressum</a></li><li><a href="/datenschutz/">Datenschutz</a></li><li><a href="/agb/">AGB</a></li></ul>
     </div>
   </div>
   <div class="f-bottom">

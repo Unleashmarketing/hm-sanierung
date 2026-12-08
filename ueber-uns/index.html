@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Über uns: Heinzelmänner GmbH aus Leimen | HM Sanierung</title>
 <meta name="description" content="Lernen Sie das Team hinter HM Sanierung kennen: Heinzelmänner GmbH aus Leimen, 45 eigene Handwerker, seit 22 Jahren in Rhein-Neckar, Vorderpfalz und Heilbronn.">
-<meta name="robots" content="noindex, follow">
 <meta name="author" content="HM Sanierung">
 <link rel="canonical" href="https://hm-sanierung.com/ueber-uns/">
 <meta property="og:title" content="Über uns: Heinzelmänner GmbH aus Leimen | HM Sanierung">
@@ -22,6 +21,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="preload" as="image" href="/img/team-900.webp" imagesrcset="/img/team-900.webp 900w, /img/team-1600.webp 1600w" imagesizes="(max-width: 960px) calc(100vw - 40px), 580px">
 <style>:root{
   --ink:#0A0A0A;
   --ink-soft:#1A1A1A;
@@ -944,7 +944,7 @@ footer{background:var(--ink); color:rgba(255,255,255,0.55); padding:56px 0 24px;
 .calc-note{font-size:0.86rem; color:rgba(255,255,255,0.55); line-height:1.55; margin-bottom:8px}
 .calc-result .btn{margin-top:auto; min-height:52px}
 /* ============ ÜBER UNS ============ */
-.about-hero-visual{position:relative; aspect-ratio:4/3; max-width:580px; width:100%; margin-left:auto; border-radius:14px; overflow:hidden; background:var(--paper-2)}
+.about-hero-visual{position:relative; aspect-ratio:3/2; max-width:580px; width:100%; margin-left:auto; border-radius:14px; overflow:hidden; background:var(--paper-2)}
 @media(max-width:960px){.about-hero-visual{margin:0 auto}}
 .about-hero-visual img{width:100%; height:100%; object-fit:cover; display:block}
 .about-hero-visual .pmeta{position:absolute; left:0; right:0; bottom:0; padding:42px 18px 18px; background:linear-gradient(transparent, rgba(0,0,0,0.6)); color:#fff; font-size:0.85rem; font-weight:600}
@@ -952,19 +952,6 @@ footer{background:var(--ink); color:rgba(255,255,255,0.55); padding:56px 0 24px;
   background:repeating-linear-gradient(135deg, var(--paper-2) 0 14px, var(--line-soft) 14px 28px);
   color:var(--muted); font-size:0.74rem; font-weight:600; letter-spacing:0.08em; text-transform:uppercase}
 .photo-slot svg{width:34px; height:34px; stroke:var(--muted-light); fill:none; stroke-width:1.6}
-
-.about-story{background:var(--paper-2)}
-.story-grid{display:grid; grid-template-columns:1.1fr 0.9fr; gap:64px; align-items:start}
-@media(max-width:900px){.story-grid{grid-template-columns:1fr; gap:40px}}
-.story-text h2{margin-bottom:22px}
-.story-text p{color:var(--muted); font-size:1.02rem; line-height:1.75; margin-bottom:18px; max-width:60ch}
-.story-text p strong{color:var(--ink); font-weight:600}
-.stat-grid{display:grid; grid-template-columns:repeat(2, 1fr); gap:2px; background:var(--line); border:1px solid var(--line); border-radius:6px; overflow:hidden}
-.stat{background:var(--paper); padding:26px 22px; display:flex; flex-direction:column; gap:8px}
-.stat strong{font-family:var(--heading); font-size:clamp(1.8rem, 3vw, 2.4rem); font-weight:700; letter-spacing:-0.03em; line-height:1; color:var(--ink)}
-.stat span{font-size:0.84rem; color:var(--muted); line-height:1.45}
-.stat.wide{grid-column:1/-1}
-@media(max-width:420px){.stat{padding:20px 16px}}
 
 .about-values{background:var(--paper)}
 .about-values .principle{background:var(--paper-2)}
@@ -986,24 +973,39 @@ footer{background:var(--ink); color:rgba(255,255,255,0.55); padding:56px 0 24px;
 .about-crew h2{color:#fff}
 .about-crew .eyebrow{color:#FFB26B}
 .about-crew .sh p{color:rgba(255,255,255,0.72)}
-.crew-visual{aspect-ratio:21/9; border-radius:10px; overflow:hidden; background:#1f1f1f}
+.crew-visual{aspect-ratio:16/9; border-radius:10px; overflow:hidden; background:#1f1f1f}
 @media(max-width:720px){.crew-visual{aspect-ratio:4/3}}
-.crew-visual img{width:100%; height:100%; object-fit:cover; display:block}
+.crew-visual img{width:100%; height:100%; object-fit:cover; object-position:50% 70%; display:block}
 .about-crew .photo-slot{background:repeating-linear-gradient(135deg, #1b1b1b 0 14px, #252525 14px 28px); color:rgba(255,255,255,0.6)}
 .about-crew .photo-slot svg{stroke:rgba(255,255,255,0.5)}
 .trade-list{display:flex; flex-wrap:wrap; gap:10px; margin-top:28px; list-style:none}
 .trade-list li{border:1px solid rgba(255,255,255,0.24); border-radius:100px; padding:8px 16px; font-size:0.86rem; color:rgba(255,255,255,0.9)}
 
-.region-grid{display:grid; grid-template-columns:0.9fr 1.1fr; gap:56px; align-items:start}
-@media(max-width:900px){.region-grid{grid-template-columns:1fr; gap:36px}}
-.loc-list{list-style:none; border-top:1px solid var(--line)}
-.loc-list li{padding:16px 0; border-bottom:1px solid var(--line); display:flex; justify-content:space-between; align-items:baseline; gap:16px}
-.loc-list strong{font-family:var(--heading); font-size:1.1rem; font-weight:600}
-.loc-list span{color:var(--muted); font-size:0.86rem; text-align:right}
 .region-text h2{margin-bottom:16px}
 .region-text p{color:var(--muted); line-height:1.7; max-width:56ch}
+.about-services{background:var(--paper-2)}
+.svc-list{display:grid; grid-template-columns:repeat(3, 1fr); gap:20px; margin-top:40px}
+@media(max-width:960px){.svc-list{grid-template-columns:repeat(2, 1fr)}}
+@media(max-width:560px){.svc-list{grid-template-columns:1fr; gap:12px}}
+.svc-item{background:var(--paper); border:1px solid var(--line); border-radius:8px; padding:26px 24px; display:flex; flex-direction:column; gap:10px; transition:border-color 0.2s, transform 0.2s}
+.svc-item:hover{border-color:var(--ink-soft); transform:translateY(-2px)}
+.svc-item h3{font-size:1.15rem}
+.svc-item p{color:var(--muted); font-size:0.92rem; line-height:1.6; flex:1}
+.svc-more{font-size:0.84rem; font-weight:600; color:var(--accent)}
+.benefit-band{display:grid; grid-template-columns:repeat(4, 1fr); margin-top:40px; border-top:1px solid var(--line); padding-top:28px}
+.benefit-band > div{display:flex; flex-direction:column; gap:6px; padding:0 20px}
+.benefit-band > div:first-child{padding-left:0}
+.benefit-band > div + div{border-left:1px solid var(--line)}
+.benefit-band strong{font-family:var(--heading); font-size:clamp(1.5rem, 2.6vw, 2.1rem); font-weight:700; letter-spacing:-0.03em; line-height:1}
+.benefit-band span{font-size:0.84rem; color:var(--muted)}
+@media(max-width:760px){.benefit-band{grid-template-columns:repeat(2, 1fr); row-gap:24px} .benefit-band > div:nth-child(3){border-left:none; padding-left:0}}
 .city-chips{display:flex; flex-wrap:wrap; gap:8px; list-style:none; margin-top:20px}
 .city-chips li{background:var(--paper-2); border:1px solid var(--line); border-radius:100px; padding:6px 14px; font-size:0.84rem}
+
+/* Top-Level-Link in der Navigation (Über uns) */
+.nav-top-link{display:inline-flex; align-items:center; font-weight:500}
+.nav-top-link[aria-current="page"]{color:var(--accent)}
+@media(max-width:980px){.nav-links .nav-top-link{display:block; width:100%; padding:12px 10px; font-family:var(--heading); font-weight:700; font-size:1.05rem}}
 </style>
 <script type="application/ld+json">[
   {
@@ -1103,6 +1105,7 @@ window.gtag_report_lead=function(send_to){gtag('event','conversion',{'send_to':s
           </a>
         </div>
       </div>
+      <a href="/ueber-uns/" class="nav-top-link" aria-current="page">Über uns</a>
       <div class="mobile-contact-group">
         <span class="mobile-contact-label">Kontakt</span>
         <a href="tel:+4962249689465" class="nav-mobile-only nav-phone-link">
@@ -1141,7 +1144,7 @@ window.gtag_report_lead=function(send_to){gtag('event','conversion',{'send_to':s
     <div class="bad-hero-copy">
       <div class="eyebrow fade-up visible">Über uns · Heinzelmänner GmbH · Leimen</div>
       <h1 class="hero-title fade-up visible">Die Menschen hinter HM Sanierung.</h1>
-      <p class="hero-lede fade-up visible d1">Kein Vermittlungsportal, kein Callcenter: <strong>45 eigene Leute aus der Region</strong>, die seit 22 Jahren Häuser in Rhein-Neckar, der Vorderpfalz und im Raum Heilbronn in Schuss halten. Sie wissen vorher, wer bei Ihnen klingelt.</p>
+      <p class="hero-lede fade-up visible d1">Kein Vermittlungsportal, kein Callcenter: <strong>45 eigene Leute aus der Region</strong>, die Ihr Projekt in Rhein-Neckar, der Vorderpfalz und im Raum Heilbronn von der Beratung bis zur Übergabe begleiten. Sie wissen vorher, wer bei Ihnen klingelt.</p>
       <div class="hero-actions fade-up visible d2">
         <a href="#anfrage" class="btn btn-accent btn-lg">Angebot anfragen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
         <a href="tel:+4962249689465" class="btn btn-outline btn-lg">06224 9689465</a>
@@ -1153,27 +1156,8 @@ window.gtag_report_lead=function(send_to){gtag('event','conversion',{'send_to':s
       </div>
     </div>
     <div class="about-hero-visual fade-up visible d1">
-      <div class="photo-slot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg><span>Teamfoto</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- GESCHICHTE + ZAHLEN -->
-<section id="geschichte" class="about-story">
-  <div class="wrap story-grid">
-    <div class="story-text fade-up">
-      <div class="eyebrow">Unsere Geschichte</div>
-      <h2>Vom Hausmeister&shy;service zum Sanierungs&shy;betrieb</h2>
-      <p>Hinter HM Sanierung steht die <strong>Heinzelmänner GmbH aus Leimen</strong>. Als Hausmeister- und Gebäudeservice betreuen wir Wohn- und Gewerbeimmobilien in der ganzen Metropolregion Rhein-Neckar, heute rund <strong>130 Mehrfamilienhäuser und 37 Gewerbeobjekte</strong>.</p>
-      <p>Wer jeden Tag in so vielen Häusern unterwegs ist, kennt Bausubstanz von innen: alte Leitungen, müde Bäder, abgetretene Böden, Wohnungen, die nach einem Auszug geräumt und wieder bewohnbar gemacht werden müssen.</p>
-      <p>Unter dem Namen HM Sanierung bündeln wir dieses Wissen für private Eigentümer, Vermieter und Hausverwaltungen: <strong>Badsanierung, Bodenverlegung, Trockenbau, Malerarbeiten, Entrümpelung und Komplettsanierungen</strong>, mit eigenen Handwerkern und einem festen Ansprechpartner.</p>
-    </div>
-    <div class="stat-grid fade-up d1">
-      <div class="stat"><strong>22</strong><span>Jahre in Rhein-Neckar, Vorderpfalz &amp; Heilbronn</span></div>
-      <div class="stat"><strong>45</strong><span>eigene Mitarbeiter, keine Subunternehmer</span></div>
-      <div class="stat"><strong>130</strong><span>Mehrfamilienhäuser in laufender Betreuung</span></div>
-      <div class="stat"><strong>37</strong><span>Gewerbeobjekte in laufender Betreuung</span></div>
-      <div class="stat wide"><strong>4,9 ★</strong><span>Durchschnitt aus über 180 Kundenbewertungen</span></div>
+      <img src="/img/team-900.webp" srcset="/img/team-900.webp 900w, /img/team-1600.webp 1600w" sizes="(max-width: 960px) calc(100vw - 40px), 580px" alt="Das Team der Heinzelmänner GmbH vor dem Firmensitz in Leimen" width="1600" height="1067" fetchpriority="high">
+      <div class="pmeta">Ein Teil unseres Teams am Sitz in Leimen</div>
     </div>
   </div>
 </section>
@@ -1183,14 +1167,14 @@ window.gtag_report_lead=function(send_to){gtag('event','conversion',{'send_to':s
   <div class="wrap">
     <div class="sh fade-up">
       <div class="eyebrow">Wofür wir stehen</div>
-      <h2>Vier Versprechen, an denen Sie uns messen können</h2>
+      <h2>Sechs Versprechen, an denen Sie uns messen können</h2>
       <p>Handwerk ist Vertrauenssache. Darum arbeiten wir nach Regeln, die Sie vorher kennen und hinterher überprüfen können.</p>
     </div>
     <div class="principle-grid">
       <div class="principle fade-up">
         <div class="pnum">01</div>
         <h3>Eigene Leute statt Subunternehmer</h3>
-        <p>Wer bei Ihnen arbeitet, ist bei uns angestellt. Das heißt: feste Teams, bekannte Gesichter und klare Verantwortung, wenn etwas nicht passt.</p>
+        <p>Wer bei Ihnen arbeitet, ist bei uns angestellt. Feste Teams, bekannte Gesichter und klare Verantwortung, wenn etwas nicht passt.</p>
       </div>
       <div class="principle fade-up d1">
         <div class="pnum">02</div>
@@ -1204,6 +1188,16 @@ window.gtag_report_lead=function(send_to){gtag('event','conversion',{'send_to':s
       </div>
       <div class="principle fade-up d1">
         <div class="pnum">04</div>
+        <h3>Ehrliche Beratung</h3>
+        <p>Wir sagen Ihnen, was wirklich nötig ist, und auch, was nicht. Überraschungen auf der Baustelle besprechen wir mit Foto, bevor es weitergeht.</p>
+      </div>
+      <div class="principle fade-up">
+        <div class="pnum">05</div>
+        <h3>Schnell erreichbar</h3>
+        <p>Rückmeldung binnen 48 Stunden, kostenloser Vor-Ort-Termin und während der Arbeiten ein kurzes Update vom Bauleiter.</p>
+      </div>
+      <div class="principle fade-up d1">
+        <div class="pnum">06</div>
         <h3>Sauber, pünktlich, diskret</h3>
         <p>Wir decken ab, räumen täglich auf und übergeben besenrein. Was wir in Ihrem Zuhause sehen, bleibt bei uns.</p>
       </div>
@@ -1211,31 +1205,27 @@ window.gtag_report_lead=function(send_to){gtag('event','conversion',{'send_to':s
   </div>
 </section>
 
-<!-- TEAM -->
-<section id="team" class="about-team">
+<!-- LEISTUNGEN -->
+<section id="leistungen" class="about-services">
   <div class="wrap">
     <div class="sh fade-up">
-      <div class="eyebrow">Unser Team</div>
-      <h2>Ihre Ansprechpartner</h2>
-      <p>Diese Menschen planen, koordinieren und beantworten Ihre Fragen, vom ersten Anruf bis zur Übergabe.</p>
+      <div class="eyebrow">Was wir für Sie tun</div>
+      <h2>Alle Gewerke aus einer Hand</h2>
+      <p>Ob einzelnes Bad oder komplette Wohnung: Wir planen, koordinieren und führen alles mit eigenen Handwerkern aus.</p>
     </div>
-    <div class="team-grid">
-      <div class="person fade-up">
-        <div class="person-img"><div class="photo-slot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg><span>Foto Sascha Heck</span></div></div>
-        <div class="person-body"><span class="person-role">Geschäftsführer</span><h3>Sascha Heck</h3></div>
-      </div>
-      <div class="person fade-up d1">
-        <div class="person-img"><div class="photo-slot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg><span>Einzelfoto</span></div></div>
-        <div class="person-body"><span class="person-role">Bauleitung</span><h3>Name</h3></div>
-      </div>
-      <div class="person fade-up d2">
-        <div class="person-img"><div class="photo-slot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg><span>Einzelfoto</span></div></div>
-        <div class="person-body"><span class="person-role">Büro &amp; Terminplanung</span><h3>Name</h3></div>
-      </div>
-      <div class="person fade-up d3">
-        <div class="person-img"><div class="photo-slot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg><span>Einzelfoto</span></div></div>
-        <div class="person-body"><span class="person-role">Meister / Vorarbeiter</span><h3>Name</h3></div>
-      </div>
+    <div class="svc-list">
+      <a class="svc-item fade-up" href="/badsanierung/"><h3>Badsanierung</h3><p>Komplettbad, Walk-in-Dusche, barrierefreies Bad oder Gäste-WC.</p><span class="svc-more">Mehr erfahren →</span></a>
+      <a class="svc-item fade-up d1" href="/bodenverlegung/"><h3>Bodenverlegung</h3><p>Parkett, Vinyl, Laminat und Fliesen, inklusive Untergrund.</p><span class="svc-more">Mehr erfahren →</span></a>
+      <a class="svc-item fade-up d2" href="/entruempelung/"><h3>Entrümpelung</h3><p>Wohnungen, Häuser, Keller und Dachböden, besenrein und diskret.</p><span class="svc-more">Mehr erfahren →</span></a>
+      <a class="svc-item fade-up" href="#anfrage"><h3>Komplett- &amp; Kernsanierung</h3><p>Die ganze Wohnung oder das ganze Haus, koordiniert von einem Bauleiter.</p><span class="svc-more">Anfragen →</span></a>
+      <a class="svc-item fade-up d1" href="#anfrage"><h3>Trockenbau</h3><p>Neue Wände, abgehängte Decken, Raumaufteilung nach Ihren Wünschen.</p><span class="svc-more">Anfragen →</span></a>
+      <a class="svc-item fade-up d2" href="#anfrage"><h3>Malerarbeiten</h3><p>Wände, Decken, Lackierarbeiten, sauber abgeklebt und abgedeckt.</p><span class="svc-more">Anfragen →</span></a>
+    </div>
+    <div class="benefit-band fade-up">
+      <div><strong>45</strong><span>eigene Handwerker</span></div>
+      <div><strong>1</strong><span>Ansprechpartner für alles</span></div>
+      <div><strong>48 h</strong><span>bis zur Rückmeldung</span></div>
+      <div><strong>4,9 ★</strong><span>aus 180+ Bewertungen</span></div>
     </div>
   </div>
 </section>
@@ -1249,7 +1239,7 @@ window.gtag_report_lead=function(send_to){gtag('event','conversion',{'send_to':s
       <p>Sanitär, Fliesen, Elektro, Boden, Trockenbau und Maler: Alle wichtigen Gewerke sind im eigenen Haus. Darum gibt es keine Wartezeiten zwischen den Schritten.</p>
     </div>
     <div class="crew-visual fade-up">
-      <div class="photo-slot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg><span>Foto Handwerker-Team</span></div>
+      <img src="/img/handwerker-900.webp" srcset="/img/handwerker-900.webp 900w, /img/handwerker-1600.webp 1600w" sizes="(max-width: 1200px) calc(100vw - 40px), 1136px" alt="Handwerker der Heinzelmänner GmbH vor ihren Firmenfahrzeugen" loading="lazy" decoding="async" width="1600" height="1067">
     </div>
     <ul class="trade-list fade-up">
       <li>Sanitär</li><li>Fliesen</li><li>Elektro</li><li>Bodenverlegung</li><li>Trockenbau</li><li>Malerarbeiten</li><li>Entrümpelung</li>
@@ -1259,21 +1249,15 @@ window.gtag_report_lead=function(send_to){gtag('event','conversion',{'send_to':s
 
 <!-- REGION -->
 <section id="region">
-  <div class="wrap region-grid">
+  <div class="wrap">
     <div class="region-text fade-up">
       <div class="eyebrow">Hier sind wir zu Hause</div>
       <h2>Aus der Region, für die Region</h2>
-      <p>Kurze Wege bedeuten schnelle Termine. Von Leimen aus sind unsere Teams in der ganzen Metropolregion Rhein-Neckar, in der Vorderpfalz und im Raum Heilbronn unterwegs.</p>
+      <p>Kurze Wege bedeuten schnelle Termine. Von unserem Sitz in Leimen aus sind unsere Teams in der ganzen Metropolregion Rhein-Neckar, in der Vorderpfalz und im Raum Heilbronn unterwegs.</p>
       <ul class="city-chips">
         <li>Heidelberg</li><li>Mannheim</li><li>Ludwigshafen</li><li>Heilbronn</li><li>Schwetzingen</li><li>Leimen</li><li>Sinsheim</li><li>Walldorf</li><li>Weinheim</li><li>Frankenthal</li><li>Neustadt an der Weinstraße</li><li>Worms</li>
       </ul>
     </div>
-    <ul class="loc-list fade-up d1">
-      <li><strong>Leimen</strong><span>Hauptsitz · Im Hagen 4, 69181 Leimen</span></li>
-      <li><strong>Heidelberg</strong><span>Standort</span></li>
-      <li><strong>Schwetzingen</strong><span>Standort</span></li>
-      <li><strong>Worms</strong><span>Standort</span></li>
-    </ul>
   </div>
 </section>
 
@@ -1341,8 +1325,8 @@ window.gtag_report_lead=function(send_to){gtag('event','conversion',{'send_to':s
       <p style="margin-top:10px"><a href="tel:+4962249689465" style="color:#fff">06224 9689465</a><br><a href="mailto:info@hm-sanierung.com">info@hm-sanierung.com</a></p>
     </div>
     <div>
-      <h2>Rechtliches</h2>
-      <ul><li><a href="/impressum/">Impressum</a></li><li><a href="/datenschutz/">Datenschutz</a></li><li><a href="/agb/">AGB</a></li></ul>
+      <h2>Unternehmen</h2>
+      <ul><li><a href="/ueber-uns/">Über uns</a></li><li><a href="/impressum/">Impressum</a></li><li><a href="/datenschutz/">Datenschutz</a></li><li><a href="/agb/">AGB</a></li></ul>
     </div>
   </div>
   <div class="f-bottom">
@@ -1353,7 +1337,7 @@ window.gtag_report_lead=function(send_to){gtag('event','conversion',{'send_to':s
 
 <!-- MOBILE STICKY -->
 <div class="m-sticky">
-  <a href="tel:+4962249689465" class="btn">Angebot anfragen</a>
+  <a href="tel:+4962249689465" class="btn">Anrufen</a>
   <a href="#anfrage" class="btn btn-accent">Angebot anfragen</a>
 </div>
 <script>// Nav scroll
